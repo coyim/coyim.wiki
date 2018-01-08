@@ -1,6 +1,6 @@
 This page tries to give a rough overview of the OTR implementation and version for different clients.
-It's meant to help debugging of OTR problems. Hopefully it shows soon OTRv4 implementations as well :D
-See also the [otr.im client list](https://otr.im/clients.html) for available clients.
+It's meant to help debugging of OTR problems. Hopefully it shows soon OTRv4 implementations as well.
+See also the [otr.im client list](https://otr.im/clients.html) or the [wikipedia otr client list](https://en.wikipedia.org/wiki/Off-the-Record_Messaging#Client_support) for available clients.
 
 # Multi-platform
 
