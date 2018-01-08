@@ -8,7 +8,7 @@ See also the [otr.im client list](https://otr.im/clients.html) for available cli
 
 ## [weechat-otr](https://github.com/mmb/weechat-otr)
 
-- Supports OTRv2 in latest release
+- Supports only OTRv2 in latest release
 - Based on the [pure python otr (potr) lib](https://github.com/python-otr/pure-python-otr)
 - [potr CHANGELOG](https://github.com/python-otr/pure-python-otr/blob/master/CHANGELOG#L11) talks about `work towards supporting OTRv3. no instance tag support yet`. [Issue for implementing OTRv3 instance tags shows no progress since 5 years](https://github.com/python-otr/pure-python-otr/issues/28).
 
@@ -29,4 +29,4 @@ See also the [otr.im client list](https://otr.im/clients.html) for available cli
 
 ## [Conversations](https://github.com/siacs/Conversations)
 
-- 
+- Based on [otr4j](https://github.com/otr4j/otr4j) (?) which supports up to OTRv3
