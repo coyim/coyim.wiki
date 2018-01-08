@@ -24,6 +24,10 @@ See also the [otr.im client list](https://otr.im/clients.html) for available cli
 
 - Based on [libotr](https://github.com/off-the-record/libotr), supports OTRv3 in latest release
 
+# [Profanity](http://www.profanity.im/)
+
+- Based on [libotr](https://github.com/off-the-record/libotr), supports OTRv3 in latest release (see http://www.profanity.im/otr.html)
+
 # Android
 
 ## [Chatsecure](https://github.com/guardianproject/chatsecureandroid)
