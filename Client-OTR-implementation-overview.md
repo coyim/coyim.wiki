@@ -2,6 +2,14 @@ This page tries to give a rough overview of the OTR implementation and version f
 It's meant to help debugging of OTR problems. Hopefully it shows soon OTRv4 implementations as well :D
 See also the [otr.im client list](https://otr.im/clients.html) for available clients.
 
+# Multi-platform
+
+## [Gajim ](https://gajim.org/)
+
+- [gotr plugin](https://dev.gajim.org/gajim/gajim-plugins/wikis/OffTheRecordPlugin) is based on the [pure python otr (potr) lib](https://github.com/python-otr/pure-python-otr), which only supports OTRv2 in latest release (for more details see weechat-otr notes)
+
+# Linux
+
 ## [irssi-otr](https://github.com/cryptodotis/irssi-otr)
 
 - Based on [libotr](https://github.com/off-the-record/libotr), supports OTRv3 in latest release
