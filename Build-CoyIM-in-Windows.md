@@ -14,7 +14,7 @@ There is no need to change anything there.
 
 In order to compile CoyIM you would need to configure the Configure the `GO111MODULE` user variable. For this right click in "This PC" and select properties. Then click in "Advanced system settings". Then go to "Environment Variables...". Create a new user variable with the name *GO111MODULE* and the value *off*.
 
-## Install msys2
+## Install msys2 and configure it
 
 Msys2 is a shell that would allow us to build Go applications with GTK support in Windows. Most of the commands that follow would assume you are using this shell, unless otherwise stated.
 
@@ -49,6 +49,7 @@ Make sure that the values are refresh in your shell. (only need to this the firs
 ```
 source ~/.bashrc
 ```
+## Build CoyIM
 
 Create the file structure using the `GOPATH` variable.
 
@@ -124,12 +125,13 @@ cp -r /mingw64/share/icons release/share
 cp -r /mingw64/share/glib-2.0 release/share
 ```
 
-### Build CoyIM
+Build CoyIM
 
 ```
 make win-ci-deps
 make -C ci/ release-gui-win
 ```
+In the release directory you would find the executable with the name `coyim_windows_amd64.exe`.
 
 ## References
 
