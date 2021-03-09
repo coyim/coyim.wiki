@@ -12,7 +12,7 @@ C:\Program Files\Go\bin
 
 There is no need to change anything there. 
 
-In order to compile CoyIM you would need to configure the Configure the *GO111MODULE* user variable. For this right click in "This PC" and select properties. Then click in "Advanced system settings". Then go to "Environment Variables...". Create a new user variable with the name *GO111MODULE* and the value *off*.
+In order to compile CoyIM you would need to configure the Configure the `GO111MODULE` user variable. For this right click in "This PC" and select properties. Then click in "Advanced system settings". Then go to "Environment Variables...". Create a new user variable with the name *GO111MODULE* and the value *off*.
 
 ## Install msys2
 
@@ -50,13 +50,13 @@ Make sure that the values are refresh in your shell. (only need to this the firs
 source ~/.bashrc
 ```
 
-Create the file structure using the *GOPATH* variable.
+Create the file structure using the `GOPATH` variable.
 
 ```
 mkdir -p $GOPATH/src/github.com/coyim
 ```
 
-In the case of this tutorial the *$GOPATH* variable expanded to:
+In the case of this tutorial the `$GOPATH` variable expanded to:
 
 ```
 C:\Users/user/go
