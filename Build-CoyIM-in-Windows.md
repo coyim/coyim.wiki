@@ -1,5 +1,3 @@
-# Build CoyIM in Windows
-
 In this guide you would setup a build environment for CoyIM in Windows. For this you would need to install Go for Windows and msys2. All commands in this guide assume that we are using msys2 shell, unless otherwise stated.  
 
 ## Install Go
