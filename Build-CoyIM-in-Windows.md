@@ -2,7 +2,7 @@ In this guide you would setup a build environment for CoyIM in Windows. For this
 
 ## Install Go
 
-Install [Go for Windows](https://golang.org/) and follow the wizard, by default it would configure the PATH variable with the following value:
+Install [Go for Windows](https://golang.org/dl/go1.14.15.windows-amd64.msi) version 1.14.x and follow the wizard, by default it would configure the PATH variable with the following value:
 
 ```
 C:\Program Files\Go\bin
