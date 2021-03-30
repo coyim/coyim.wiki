@@ -58,7 +58,7 @@ mkdir -p $GOPATH/src/github.com/coyim
 In the case of this tutorial the `$GOPATH` variable expanded to:
 
 ```
-C:\Users/<your_windows_user>/go
+C:\Users/<<your_windows_user_name>>/go
 ```
 
 Clone the repository
