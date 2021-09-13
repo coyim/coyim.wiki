@@ -77,6 +77,7 @@ mkdir -p release/lib
 
 export LDIR=/mingw64/bin
 
+cp $LDIR/gdbus.exe
 cp $LDIR/libatk-1.0-0.dll release
 cp $LDIR/libbz2-1.dll release
 cp $LDIR/libbrotlicommon.dll release
@@ -103,6 +104,7 @@ cp $LDIR/libharfbuzz-0.dll release
 cp $LDIR/libiconv-2.dll release
 cp $LDIR/libintl-8.dll release
 cp $LDIR/libjpeg-8.dll release
+cp $LDIR/liblzma-5.dll release
 cp $LDIR/libpango-1.0-0.dll release
 cp $LDIR/libpangocairo-1.0-0.dll release
 cp $LDIR/libpangoft2-1.0-0.dll release
@@ -117,6 +119,7 @@ cp $LDIR/libtiff-5.dll release
 cp $LDIR/libtiffxx-5.dll release
 cp $LDIR/libturbojpeg.dll release
 cp $LDIR/libwinpthread-1.dll release
+cp $LDIR/libxml2-2.dll release
 cp $LDIR/zlib1.dll release
 cp -r /mingw64/lib/gdk-pixbuf-2.0 release/lib
 cp -r /mingw64/share/icons release/share
