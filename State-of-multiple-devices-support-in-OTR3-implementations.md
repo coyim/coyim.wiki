@@ -1,3 +1,5 @@
+(NOTE: THIS PAGE IS NOW DEPRECATED, SINCE THE CONTENT IS NO LONGER RELEVANT)
+
 ### Background
 
 Multiple devices is supported in OTR3 by the use of instance tags. A OTR3 conversation is established between two (and only two) devices identified by their instance tags. Every other device that supports OTR3 and is not taking part in this OTR3 conversation MUST ignore messages not addressed to them.
