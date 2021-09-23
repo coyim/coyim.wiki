@@ -9,6 +9,7 @@ The assets are the things that CoyIM tries to protect. In this threat model, enc
 - Who a user talks to
 - When a user talks to someone
 - The content of a users communication
+- The integrity of the content of a users communication
 - Confirmation that a user said something
 - What multi-user chat rooms a user takes part in
 - The IP address of a user
