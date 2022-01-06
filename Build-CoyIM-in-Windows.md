@@ -33,7 +33,7 @@ pacman --noconfirm --needed -Sy autoconf automake make sed zlib-devel git
 Install other dependencies
 
 ```
-pacman --noconfirm --needed -Sy mingw-w64-x86_64-gcc mingw-w64-x86_64-gdb mingw-w64-x86_64-gtk3 mingw-w64-x86_64-libiconv mingw-w64-x86_64-make mingw-w64-x86_64-nsis mingw-w64-x86_64-pango mingw-w64-x86_64-pkg-config mingw-w64-x86_64-gsettings-desktop-schemas
+pacman --noconfirm --needed -Sy mingw-w64-x86_64-gcc mingw-w64-x86_64-gdb mingw-w64-x86_64-gtk3 mingw-w64-x86_64-libiconv mingw-w64-x86_64-make mingw-w64-x86_64-nsis mingw-w64-x86_64-pango mingw-w64-x86_64-pkg-config
 ```
 
 Configure the path by adding the following line in \~/.bashrc
